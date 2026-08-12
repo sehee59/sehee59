@@ -17,8 +17,10 @@
   
 ## Activities
 - **PlantStressDB** - Plant stress genome database construction · DEG analysis · Web visualization
-- **GNN Training Visualizer** - Web platform for visualizing the GNN training process **paper in preparation{Bioinformatics Application Note}**
-- **Ancestor Genome Visualization** - Web visualization of DESCHRAMBLER results **paper under review{BMC bioinformatics}**
+- **GNN Training Visualizer** - Web platform for visualizing the GNN training process </br>
+  **Paper in preparation *Bioinformatics Application Note***
+- **Ancestor Genome Visualization** - Web visualization of DESCHRAMBLER results </br>
+  **Paper under review *BMC bioinformatics***
 
 
 
