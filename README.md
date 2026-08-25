@@ -21,6 +21,7 @@
   **Paper under review *Bioinformatics Application Note***
 - **Ancestor Genome Visualization** - Web visualization of DESCHRAMBLER results </br>
   **Paper In press *BMC bioinformatics***
-🔗 [Repo](https://github.com/sehee59/Portfolio)
+
+🔗 [Portfolio](https://github.com/sehee59/Portfolio)
 
 
