@@ -18,9 +18,9 @@
 ## Activities
 - **PlantStressDB** - Plant stress genome database construction · DEG analysis · Web visualization
 - **GNN Training Visualizer** - Web platform for visualizing the GNN training process </br>
-  **Paper in preparation *Bioinformatics Application Note***
+  **Paper under review *Bioinformatics Application Note***
 - **Ancestor Genome Visualization** - Web visualization of DESCHRAMBLER results </br>
-  **Paper under review *BMC bioinformatics***
-
+  **Paper In press *BMC bioinformatics***
+🔗 [Repo](https://github.com/sehee59/Portfolio)
 
 
